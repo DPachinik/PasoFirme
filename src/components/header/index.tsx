@@ -1,4 +1,5 @@
 import { InputSearch } from "../InputSearch/InputSearch";
+import logo from '/logotipo.png'
 import { Category } from "../category";
 
 export function Header(){
@@ -15,7 +16,7 @@ export function Header(){
                 </div>
                 <div className="relative flex flex-col items-center scale-90">
                     <img 
-                    src="/public/logotipo.png" 
+                    src={logo} 
                     alt="tenis verde, logotipo"
                     className="h-10 -rotate-3"
                     />
