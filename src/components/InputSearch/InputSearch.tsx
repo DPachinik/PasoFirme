@@ -36,7 +36,7 @@ export function InputSearch(){
     return(
 
         <div className='relative  flex w-full sm:max-w-2xl  items-center justify-center gap-2'>
-            <div className="flex h-[42px] w-full sm:max-w-2xl  items-center justify-center rounded-md shadow shadow-[#A6A4A2]">
+            <div className="flex h-[42px] w-full sm:max-w-2xl  items-center justify-center ">
                 <button 
                     className='absolute left-0 flex   h-8 w-10 lg:h-auto lg:w-auto  items-center justify-center rounded-r'
                     onClick={()=>{handleSearch()}}
@@ -46,7 +46,7 @@ export function InputSearch(){
                 </button>
 
                 <input
-                    className=' w-full text-sm  h-8  outline-none pl-10 font-Poppins' 
+                    className=' w-full text-sm  h-10  outline-none pl-10 font-Poppins rounded-md border border-[#333230] text-title' 
                     type='text' 
                     placeholder={placeholder}
                     value={input}

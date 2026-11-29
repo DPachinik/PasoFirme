@@ -34,7 +34,7 @@
         --color-gray: #8E8C8A;       /* tallas y controles secundarios*/
         --color-dark: #67674A;   /* fondo exterior*/
         --color-text: #151513; /* textos y precios */
-        --color-surface:#F8F7F7;  /* tarjetas e iconos inactivos */
+        --color-surface:#EFEFEF;  /* tarjetas e iconos inactivos */
         --color-carbon:#333230; /* Subtitulos */
 
         /* Spacing */
