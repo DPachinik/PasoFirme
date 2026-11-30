@@ -13,7 +13,7 @@ export function MobileNavbar({
   loadingAdmin: boolean;
 }) {
   return (
-    <nav className="w-full flex bg-fondo justify-around mx-auto  items-center pt-2 ">
+    <nav className="w-full flex bg-fondo justify-around mx-auto  items-end p-1 ">
       <NavLink
         to="/"
         end
@@ -25,7 +25,7 @@ export function MobileNavbar({
       >
         {({ isActive }) => (
           <div className="rounded-full">
-            <HouseIcon size={32} weight={isActive ? "fill" : "regular"} />
+            <HouseIcon size={30} weight={isActive ? "fill" : "regular"} />
           </div>
         )}
       </NavLink>
@@ -40,7 +40,7 @@ export function MobileNavbar({
       >
         {({ isActive }) => (
           <div className="rounded-full p-1">
-            <HeartIcon size={32} weight={isActive ? "fill" : "regular"} />
+            <HeartIcon size={30} weight={isActive ? "fill" : "regular"} />
           </div>
         )}
       </NavLink>
@@ -48,15 +48,15 @@ export function MobileNavbar({
       <NavLink
         to="/cart"
         className={({ isActive }) =>
-          `flex items-center  py-2 rounded-xl  hover:cursor-pointer ${
+          `flex items-center   rounded-xl  hover:cursor-pointer ${
             isActive ? "bg-active text-white" : "bg-fondo text-gray"
           }`
         }
       >
         <div className="relative bg-fondo rounded-full p-1">
-          <LiaCartArrowDownSolid size={36} strokeWidth={0} />
+          <LiaCartArrowDownSolid size={34} strokeWidth={0} />
           {cart.length > 0 && (
-            <span className="absolute -right-2 -top-2 px-2.5 bg-rose-500 w-6 h-6 rounded-full flex justify-center items-center text-white">
+            <span className="absolute -right-1 -top-1 px-2.5 bg-rose-500 w-5 h-5 rounded-full flex justify-center items-center text-white">
               {cart.length}
             </span>
           )}
