@@ -73,12 +73,12 @@ export function Home(){
     return(
         <div className='flex flex-col w-full  sm:ml-[210px] sm:max-w-[calc(100%-210px)] lg:max-w-[calc(100%-210px)] lg:w-full h-100dvh lg:px-3.5 lg:flex-row bg-fondo '>
 
-            {isDetailOpen ?(
+            {isDetailOpen? (
                 <section className="sticky top-0 w-full lg:max-w-[300px] xl:max-w-[380px]  lg:bg-[#E3DEDE] lg:rounded-2xl lg:shadow lg:px-3.5 h-dvh">
                     <Outlet />
                 </section >
             ):( 
-                <section className="sticky top-0 w-full lg:max-w-[300px] xl:max-w-[380px]  lg:bg-[#E3DEDE] lg:rounded-2xl lg:shadow h-dvh">
+                <section className="hidden lg:block sticky top-0 w-full lg:max-w-[300px] xl:max-w-[380px]  lg:bg-[#E3DEDE] lg:rounded-2xl lg:shadow h-dvh">
                     <CardDesktop/>
                 </section>
 
