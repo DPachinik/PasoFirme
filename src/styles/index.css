@@ -37,7 +37,7 @@
 
         /* Colors */
         --color-primary: #95982E;           /* botones principales y elementos activos */
-        --color-secondary: #B1B070;  /* fondo destacado e imagenes */
+        --color-secondary: #C5C48E;  /* fondo destacado e imagenes */
         --color-background: #E3DEDE;     /* fondo de las pantallas */
         --color-blanco: #FFFFFF;        /* tarjetas y superficies*/
         --color-gray: #8E8C8A;       /* tallas y controles secundarios*/
@@ -45,7 +45,7 @@
         --color-text: #151513; /* textos y precios */
         --color-surface:#EFEFEF;  /* tarjetas e iconos inactivos */
         --color-carbon:#333230; /* Subtitulos */
-
+        --color-header:#F5F5F5 ;
         /* Spacing */
         --space-xs: 4px;
         --space-sm: 8px;
@@ -59,9 +59,12 @@
         --radius-lg: 16px;
         --radius-xl: 20px;
 
+          
     }
 
 }
+
+
 
 @layer utilities {
 
@@ -137,6 +140,10 @@
         background-color: var(--color-secondary)
     }
 
+    .bg-desktop{
+        background-color: var(--color-header)
+    }
+
 
 
     .bg-primary{
@@ -153,7 +160,8 @@
     .bg-secondary-rel{
         background-color: var(--secondary-rel)
     }
-    
+
+ 
     .clip{
         clip-path: polygon(20% 0%, 100% 0, 100% 100%, 0% 100%);
     }
@@ -243,7 +251,40 @@
         }
     }
 
+}
 
 
+.product-swiper .swiper-button-next,
+.product-swiper .swiper-button-prev {
+    width: 32px !important;
+    height: 32px !important;
 
+    background-color: rgba(0, 0, 0, 0.2) !important;
+    border-radius: 50% !important;
+
+    margin-top: 0 !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+
+    color: #ffffff !important;
+}
+
+.product-swiper .swiper-button-prev {
+    left: 10px !important;
+    right: auto !important;
+    padding: 8px;
+    weight:
+}
+
+.product-swiper .swiper-button-next {
+    right: 10px !important;
+    left: auto !important;
+    padding: 8px;
+}
+
+.product-swiper .swiper-button-next::after,
+.product-swiper .swiper-button-prev::after {
+    font-size: 14px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
 }
