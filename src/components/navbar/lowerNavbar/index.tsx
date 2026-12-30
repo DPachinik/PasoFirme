@@ -3,7 +3,7 @@ import { LiaCartArrowDownSolid } from "react-icons/lia";
 import { NavLink } from "react-router-dom";
 import type { CartProps } from "../../../features/cart/CartContext";
 
-export function MobileNavbar({
+export function LowerMobileNavbar({
   cart,
   signed,
   loadingAdmin,
