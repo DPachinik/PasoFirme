@@ -81,7 +81,7 @@ import { LiaCartArrowDownSolid } from "react-icons/lia";
               {tamaños.map((size) => (
                 <button
                   key={size}
-                  className=" px-4 py-2 rounded-md bg-defuse text-gray  cursor-pointer   transition-all"
+                  className=" px-4 py-2 rounded-md bg-gray-400  text-title font-medium cursor-pointer   transition-all"
                   onClick={() => setSelectedSize(size)}
                   style={selectedSize === size? { backgroundColor: "#95982E", color: "white" }: {}
                   }
