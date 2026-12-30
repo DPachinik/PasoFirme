@@ -1,19 +1,19 @@
-import {CartContext} from '../../features/cart/CartContext'
 import {AuthContext} from '../../features/auth/authContext'
 import { useContext } from 'react'
-import { NavbarMobile } from './navbarMobile';
-import { NavbarDesktop } from './navbarDesktop';
+import { SideNavbar } from './sideNavbar';
+import { CartContext } from '../../features/cart/CartContext';
+
 
 
 export function Navbar(){
-    const{ cart }= useContext(CartContext);
+
     const {signed, loadingAdmin} = useContext(AuthContext)
+    const {cart} =useContext(CartContext)
+
 
     return(
-        <>
-            <NavbarMobile cart={cart} signed={signed} loadingAdmin={loadingAdmin} />
-            <NavbarDesktop cart={cart} signed={signed} loadingAdmin={loadingAdmin} />
-
-        </>
+        <div>
+            <SideNavbar cart={cart} signed={signed} loadingAdmin={loadingAdmin} />
+        </div>
     )
 }
