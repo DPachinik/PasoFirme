@@ -4,14 +4,14 @@ import { ProductsContext } from '../../../../features/products/context/ProductsC
 import { Link } from 'react-router-dom';
 
 
-export function SimilarShoes({modelo}:{modelo:string}){
+export function SimilarShoes({modelo, path}:{modelo:string; path:string | null}){
 
     const {similar}= useContext(ProductsContext);
 
     return(
         <div>
             {similar.length>0 && (
-                <h2 className='text-2xl font-Poppins text-title mb-6 mt-10'>Productos Relacionados</h2>
+                <h2 className='text-2xl font-Poppins text-title mb-6 mt-8'>Productos Relacionados</h2>
             )}
             <Swiper
             slidesPerView={'auto'}
@@ -26,7 +26,7 @@ export function SimilarShoes({modelo}:{modelo:string}){
             >
                     
                 <article className="rounded-lg bg-white hover:bg-white  p-2  font-Poppins shadow ">
-                    <span className='absolute top-1 left-1 bg-black font-semibold text-white text-sm  px-2  rounded z-50 animate-pulse'>40% OFF</span>
+                    <span className='absolute top-1 left-1 bg-black font-semibold text-white text-sm  px-2  rounded z-50 animate-pulse'>{path?'40% OFF':'20% OFF'}</span>
 
                     <div className='relative w-full h-[95px]  rounded-t-md  overflow-hidden'>
                         <img 
