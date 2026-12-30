@@ -35,10 +35,10 @@ export function InputSearch(){
 
     return(
 
-        <div className='relative  flex w-full sm:max-w-2xl  items-center justify-center gap-2'>
-            <div className="flex h-[42px] w-full sm:max-w-2xl  items-center justify-center ">
+        <div className='relative  flex w-full sm:max-w-4xl  items-center justify-center gap-2'>
+            <div className="flex h-[42px] w-full sm:max-w-4xl  items-center justify-center ">
                 <button 
-                    className='absolute left-0 flex   h-8 w-10 lg:h-auto lg:w-auto  items-center justify-center rounded-r'
+                    className='absolute left-0 flex  pl-2 h-8 w-10 lg:h-auto lg:w-auto  items-center justify-center rounded-r'
                     onClick={()=>{handleSearch()}}
                 >
                     <SparkleIcon   size={18} className='text-olive' />
@@ -46,7 +46,7 @@ export function InputSearch(){
                 </button>
 
                 <input
-                    className=' w-full text-sm  h-10  outline-none pl-10 font-Poppins rounded-md border border-[#333230] text-title' 
+                    className=' w-full text-sm  h-10  outline-none pl-10 font-Poppins rounded-md border border-[#333230] text-title  ' 
                     type='text' 
                     placeholder={placeholder}
                     value={input}
@@ -60,7 +60,7 @@ export function InputSearch(){
             </div>
 
             <button
-            className="bg-active h-[42px] w-[42px] rounded-md flex items-center justify-center"
+            className="bg-active h-[42px] w-[42px] rounded-md flex items-center justify-center hover:cursor-pointer"
             onClick={()=>{handleSearch()}}
             >
                 <MagnifyingGlassIcon  size={26} weight="bold" className="text-white"/>
