@@ -6,9 +6,6 @@ import { ProductsContext } from '../../features/products/context/ProductsContext
 import { ImageContainer } from './components/ImagesContainer';
 import { ProductDetails } from './components/ProductDetails';
 import { SimilarShoes } from './components/similarShoes';
-import Footer from '../../components/footer';
-
-
 
 export function Detail(){
  
@@ -47,13 +44,13 @@ export function Detail(){
 
 
     return(
-        <div className='w-full'>
-            <div className='flex flex-col w-full  max-w-7xl  mx-auto '>
-                <section  className=" flex items-center justify-center  ">
-                    <div className='flex flex-col md:flex-row justify-between w-full  gap-8    rounded-lg ' >
+        <div className='w-full  flex '>
+            <div className='flex flex-col w-full  max-w-7xl '>
+                <section  className=" flex items-center justify-center w-full ">
+                    <div className='flex flex-col justify-between w-full rounded-lg' >
                         
-                        <section className=' w-full flex-1  '>
-                            <div className="grid grid-cols-3 gap-4">
+                        <section className=' w-full flex-1 mb-8 lg:mb-2  '>
+                            <div >
                             <ImageContainer product={product} />
                             </div>
                         </section>
@@ -64,15 +61,13 @@ export function Detail(){
                     </div>
                 </section>
                 
-
                 {SimilarShoes && (
-                    <section className=' px-3.5'>
-                        <SimilarShoes modelo={product.modelo} />
+                    <section className='px-3.5 lg:hidden'>
+                        <SimilarShoes modelo={product.modelo} path={path} />
                     </section>                    
                 )}
             </div>
-           
-            <Footer />
+
         </div>
 
     )
