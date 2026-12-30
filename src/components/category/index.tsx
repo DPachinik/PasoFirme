@@ -1,6 +1,6 @@
 import { BaseballCapIcon, SneakerIcon, SneakerMoveIcon } from "@phosphor-icons/react";
 import { HiFire } from "react-icons/hi";
-import { NavLink } from "react-router-dom";
+import { NavLink, useMatch } from "react-router-dom";
 
 const CATEGORIES = [
   {
@@ -12,7 +12,7 @@ const CATEGORIES = [
     hasCircleBg: true,
   },
   {
-    id: "clasicos",
+    id: "clásicos",
     to: "/clásicos",
     label: "Clásicos",
     icon: SneakerIcon,
@@ -34,9 +34,15 @@ const CATEGORIES = [
   },
 ];
 
+
 export function Category() {
+
+  const matchRootDetail = useMatch('/detail/:route/:id');
+  const params =matchRootDetail?.params?.route;
+
+
   return (
-    <section className="flex mt-8 justify-end gap-2 ">
+    <section className="flex  justify-end gap-2 text-sm ">
       {CATEGORIES.map((category) => {
         const Icon = category.icon;
 
@@ -47,15 +53,15 @@ export function Category() {
             viewTransition // 👈 Activa la transición nativa del navegador al navegar
             style={{ viewTransitionName: `cat-${category.id}` }} // 👈 Identifica cada botón para animar su posición
             className={({ isActive }) =>
-              `flex items-center py-2 rounded-xl hover:cursor-pointer ${
-                isActive
+              `flex items-center py-2 md:py-1 rounded-xl hover:cursor-pointer ${
+                isActive || (params === category.id)
                   ? "bg-active text-white px-4 order-first mr-auto"
                   : "bg-defuse text-gray px-2.5 order-2"
               }`
             }
           >
             {({ isActive }) => (
-              <div className="flex items-center">
+              <div className="flex items-center gap-2 ">
                 {/* Ícono */}
                 <div
                   className={
@@ -74,11 +80,12 @@ export function Category() {
                         : ""
                     }
                   />
-                </div>
 
+                </div>
+                <p className="hidden xl:flex ">{category.label}</p>
                 {/* Texto */}
                 {isActive && (
-                  <p className="whitespace-nowrap font-medium ml-2">
+                  <p className="whitespace-nowrap font-medium ml-2 md:hidden">
                     {category.label}
                   </p>
                 )}
